@@ -1,0 +1,3 @@
+my first ever good website made but im never touching web dev again
+
+also it was made in js I KNOW there are way more better frameworks...
