@@ -1,0 +1,367 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000000; /* Default color for text */
+  background-color: #000000; /* Default background color */
+}
+
+.heading-container {
+  font-size: 15px;
+  background-color: green;
+  margin-top: 20px; /* Adjust the space between nav and h1 */
+  text-align: center; /* Center the heading text horizontally */
+}
+
+.dark {
+  background-color: #222; /* Background color for dark theme */
+  color: #fff; /* Text color for dark theme */
+}
+
+#myButtonA {
+  background-color: #000000; /* Set button background color */
+  border: none; /* Remove default button border */
+  padding: 10px 20px; /* Add padding for spacing */
+  cursor: pointer; /* Set cursor to pointer on hover */
+}
+
+#myButtonB {
+  background-color: #000000; /* Set button background color */
+  border: none; /* Remove default button border */
+  padding: 10px 20px; /* Add padding for spacing */
+  cursor: pointer; /* Set cursor to pointer on hover */
+}
+
+#myButtonC {
+  background-color: #000000; /* Set button background color */
+  border: none; /* Remove default button border */
+  padding: 10px 20px; /* Add padding for spacing */
+  cursor: pointer; /* Set cursor to pointer on hover */
+}
+
+#myButtonD {
+  background-color: #000000; /* Set button background color */
+  border: none; /* Remove default button border */
+  padding: 10px 20px; /* Add padding for spacing */
+  cursor: pointer; /* Set cursor to pointer on hover */
+}
+
+#myButtonA:hover {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+#myButtonB:hover {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+#myButtonC:hover {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+#myButtonD:hover {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+#mySection {
+  position: relative;
+  background-color: transparent;
+  height: 380px;
+  padding: 20px;
+}
+
+#mySection::before {
+  content: "";
+  display: inline-block;
+  background-image: url("matrix.jpg");
+  background-size: cover;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+}
+
+#mydescription {
+  width: 100%;
+  background-color: red;
+  display: inline-block;
+}
+
+#mySectionT {
+  position: relative;
+  background-color: transparent;
+  height: 185px;
+  padding: 20px;
+}
+
+#mySectionT::before {
+  content: "";
+  background-color: black;
+  background-size: cover;
+  opacity: 0.5;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.myButtonA-hover-active {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+.myButtonB-hover-active {
+  background-color: #000000; 
+  outline: 1px solid #ffffff; 
+  color: green;
+}
+
+header {
+  background-color: #000000;
+  padding: 20px;
+  display: flex; /* Arrange logo and navigation bar horizontally */
+  justify-content: space-between; /* Space items evenly */
+  align-items: center; /* Align items vertically in center */
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  margin-right: 50px;
+  position: relative;
+  right: -30vw;
+}
+
+.hero h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.heroT h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.paragraph-container { /* Assuming a parent container */
+  position: relative; /* Establish relative positioning context */
+}
+
+.paragraph2 {
+  left: 950px;
+  background-color: #000000;  /* Black background */
+  color: white;
+  padding: 35px;
+  padding-top: 10px;
+  font-size: 22px; /* Adjust font sizes as needed */
+  text-align: center; /* Text alignment */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: absolute; /* Position relative to .paragraph-container */
+  /* Use top, left, bottom, and right properties for positioning */
+}
+
+.paragraph {
+  top: 20px;
+  left: 500px;
+  background-color: #000000;  /* Black background */
+  color: white;
+  padding: 80px;
+  padding-top: 25px;
+  font-size: 22px; /* Adjust font sizes as needed */
+  text-align: center; /* Text alignment */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: absolute; /* Position relative to .paragraph-container */
+  /* Use top, left, bottom, and right properties for positioning */
+}
+
+.paragraph3 {
+  left: 550px; /* Adjust as needed */
+  margin-top: -245px; /* Adjust as needed */
+  color: white;
+  padding: 35px;
+  padding-top: 10px;
+  font-size: 22px; /* Adjust font sizes as needed */
+  text-align: center; /* Text alignment */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: absolute; /* Already defined */
+}
+
+.paragraph4 {
+  left: 350px; /* Adjust as needed */
+  margin-top: -245px; /* Adjust as needed */
+  color: white;
+  padding: 35px;
+  padding-top: 10px;
+  font-size: 22px; /* Adjust font sizes as needed */
+  text-align: center; /* Text alignment */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: absolute; /* Already defined */
+}
+
+/* Media queries for responsive positioning (adjust breakpoints and styles as desired) */
+@media screen and (max-width: 768px) {
+  .paragraph3 {
+    left: 80%; /* Center horizontally on smaller screens */
+    transform: translateX(-50%); /* Maintain centered alignment */
+    margin-top: -1280px; /* Adjust margin for smaller screens */
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .paragraph3 {
+    left: 30%; /* Adjust left position for medium screens */
+    margin-top: 250px; /* Adjust margin for medium screens */
+  }
+}
+
+
+@media screen and (max-width: 768px) { /* Target screens less than 768px wide */
+  .paragraph-container {
+    display: flex; /* Use flexbox for layout on smaller screens */
+    justify-content: space-between; /* Distribute paragraphs evenly */
+    align-items: flex-end; /* Align paragraphs to the bottom */
+  }
+
+  .paragraph, .paragraph2 {
+    position: static; /* Remove absolute positioning on smaller screens */
+    width: 45%; /* Adjust width as needed for both paragraphs */
+  }
+}
+
+.content-container {
+  display: flex; /* Use flexbox for layout */
+}
+
+@media screen and (max-width: 768px) { /* Target screens less than 768px wide */
+  .content-container {
+    flex-direction: column; /* Stack elements vertically on small screens */
+    margin-left: -250px;
+  }
+
+  .content-container iframe {
+    order: 2; /* Move iframe below the image on small screens (optional) */
+    /* Adjust other properties for smaller screens (e.g., width, margin) */
+  }
+}
+
+.content {
+  padding: 20px;
+}
+
+.video {
+  margin: 20px auto;
+  width: 80%;
+}
+
+footer {
+  padding-top: 1px;
+  text-align: center;
+  background-color: #22773e;
+}
+
+#myImage {
+  width: 500px;
+  height: 250px;
+  margin-top: -250px;
+  margin-left: 420px;
+}
+
+#myImage2 {
+  height: 350px;
+  margin-top: -650px;
+  margin-left: 1000px;
+}
+
+/* Media queries for responsive positioning (adjust breakpoints and margins as desired) */
+@media screen and (max-width: 768px) {
+  #myImage {
+    margin-top: -300px; /* Adjust margin for smaller screens */
+    margin-left: 270px; /* Adjust margin for smaller screens */
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  #myImage {
+    margin-top: -250px; /* Adjust margin for medium screens */
+    margin-left: 250px; /* Adjust margin for medium screens */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #myImage2 {
+    margin-top: -700px; /* Adjust margin for smaller screens */
+    margin-left: 270px; /* Adjust margin for smaller screens */
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  #myImage2 {
+    margin-top: -250px; /* Adjust margin for medium screens */
+    margin-left: 250px; /* Adjust margin for medium screens */
+  }
+}
+
+#myIframe {
+  margin-top: -245px;
+  margin-left: 1000px;
+}
+
+/* Media queries for responsive positioning (adjust breakpoints and margins as desired) */
+@media screen and (max-width: 768px) {
+  #myIframe {
+    margin-top: -700px; /* Adjust margin for smaller screens */
+    margin-left: 200px; /* Adjust margin for smaller screens */
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  #myIframe {
+    margin-top: 500px; /* Adjust margin for medium screens */
+    margin-left: 750px; /* Adjust margin for medium screens */
+  }
+}
+
+.loading {
+  /* Styles for animation element (optional) */
+  position: fixed; /* Keep on top of content */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex; /* Center content horizontally and vertically */
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-text {
+  /* Styles for loading text */
+  color: white; /* White text */
+  font-size: 20px;
+  text-align: center;
+}
+
+
+/*img {
+  position: relative;
+  bottom: 280px;
+  left: 1150px;
+}
+
+/* Add additional styles for images, buttons, etc. as needed */
+

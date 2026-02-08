@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Mindset</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+  <button id="button" type="button" name="button" onclick="darkMode()" style="position: absolute; top: 0px; left: 0px;">White Mode</button>
+
+  <header>
+    <nav>
+      <a id="myButtonA" href="index.html">Homepage</a>
+      <a id="myButtonB" href="aboutus.html">About Us</a>
+      <a id="myButtonC" href="meditation.html">Meditation</a>
+      <a id="myButtonD" href="workout.html">Working Out</a>
+    </nav>
+  </header>
+  <div class="heading-container"> <h1>Strong Mentally - Strong Phisically</h1>
+  </div>  
+
+  <main>
+    <div class="hero">
+      <div class="background">
+        <div class="paragraph-container">
+          <p class="paragraph"> 
+            <br>The website is about becoming a better version 
+            <br>of yourself compared to who you are now and who 
+            <br>you can become for the people that you love.
+          </p>
+          <p class="paragraph2"> 
+            <br>If you would like to know more information about what our
+            <br>website is, completely free you are free to do so. We have 
+            <br>content about meditation, working out and much more in
+            <br>near future
+          </p>
+        </div>
+      </div>
+
+      <div id="mySection">
+      </div>
+
+      <div class="content">
+      </div>
+
+      <div class="heroT">
+        <div id="mySectionT">
+        </div>
+        <div class="content-container">
+          <img src="mindset 1.PNG" id="myImage" alt="Mindset 1" style="position: absolute;">
+          <iframe id="myIframe" width="600" height="315" src="https://www.youtube.com/embed/TLKxdTmk-zc?si=FNyr2Gfd4VPPZpA" style="position: absolute;"></iframe>
+        </div>
+        <div class="paragraph3">
+          <p><br>A video that might interest<br>you about what kind of<br>content our staff member<br>is trying to provide for our<br>users and their benefit.</p>
+        </div>
+      </div>
+
+      <div class="content">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Contact us: dailymindset@gmail.com</p>
+    <p>&copy; 2024 Daily Mindset</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+<script>
+  var lol = 0
+  var lol2 = 0
+  var element = document.querySelector('.paragraph');
+  var element2 = document.querySelector('.paragraph2');
+  var element3 = document.querySelector('.paragraph3');
+
+  document.addEventListener('click', (event) => {
+  // Check if clicked element is a navigation link
+  if (event.target.tagName === 'A' && event.target.closest('nav')) {
+    event.preventDefault(); // Prevent default link behavior
+
+    // Create loading text element
+    const loadingText = document.createElement('div');
+    loadingText.textContent = "Loading..."; // Set loading text
+    loadingText.classList.add('loading-text'); // Add CSS class for styling
+
+    // Create animation element (replace with your desired animation logic)
+    const animation = document.createElement('div');
+    animation.classList.add('loading'); // Add CSS class for styling (optional)
+    animation.appendChild(loadingText); // Add loading text to animation
+
+    document.body.appendChild(animation); // Append animation to body
+
+    setTimeout(() => {
+      window.location.href = event.target.href; // Redirect after delay
+      animation.remove(); // Remove animation element after redirect
+    }, 1000); // Delay for 1 second (adjust as needed)
+  }
+});
+
+
+
+  function darkMode() 
+  {
+      document.getElementById('button').onclick = function() 
+      {
+          const newButton = document.createElement('button');
+          if (lol2 == 0) 
+          {
+              document.body.appendChild(newButton);
+              lol2 = 1
+          }
+      }
+
+      if (lol == 0) 
+      {  
+
+          document.body.style.backgroundColor = "white";
+          document.body.style.color = "white" 
+
+          element.style.color = "black";
+          element.style.backgroundColor = "white";
+
+          element2.style.color = "black";
+          element2.style.backgroundColor = "white";
+
+          //element3.style.color = "black";
+          //element3.style.backgroundColor = "white";
+          
+          var elem = document.getElementById('button');
+          elem.parentNode.removeChild(elem);
+
+          const newButton = document.createElement('button');
+          newButton.textContent = 'Black Mode';
+
+          const myButtonA = document.getElementById("myButtonA");
+          const myButtona = document.getElementById("myButtonB");
+          const myButtonc = document.getElementById("myButtonC");
+          const myButtond = document.getElementById("myButtonD");
+
+          myButtonA.addEventListener("mouseover", () => {
+            myButtonA.classList.add("myButtonA-hover-active"); 
+            myButtonA.style.color = "white";
+          });
+
+          myButtona.addEventListener("mouseover", () => {
+            myButtona.classList.add("myButtonA-hover-active"); 
+            myButtona.style.color = "white";
+          });
+
+          myButtonc.addEventListener("mouseover", () => {
+            myButtonc.classList.add("myButtonA-hover-active"); 
+            myButtonc.style.color = "white";
+          });
+
+          myButtond.addEventListener("mouseover", () => {
+            myButtond.classList.add("myButtonA-hover-active"); 
+            myButtond.style.color = "white";
+          });
+
+          myButtonA.addEventListener("mouseout", () => {
+            myButtonA.classList.remove("myButtonA-hover-active"); 
+            myButtonA.style.color = "white";
+          });
+
+          myButtona.addEventListener("mouseout", () => {
+            myButtona.classList.remove("myButtonA-hover-active"); 
+            myButtona.style.color = "white";
+          });
+
+          myButtonc.addEventListener("mouseout", () => {
+            myButtonc.classList.remove("myButtonA-hover-active"); 
+            myButtonc.style.color = "white";
+          });
+
+          myButtond.addEventListener("mouseout", () => {
+            myButtond.classList.remove("myButtonA-hover-active"); 
+            myButtond.style.color = "white";
+          });
+
+          newButton.style.position = 'absolute';
+          newButton.style.top = '0px'; 
+          newButton.style.left = '0px'; 
+          
+          document.body.appendChild(newButton);
+
+          const newButtonDark = document.createElement('button');
+          
+          newButton.addEventListener('click', () => {
+              document.body.style.backgroundColor = "black";
+              document.body.style.color = "black"
+              
+              element.style.color = "white";
+              element.style.backgroundColor = "black";
+
+              element2.style.color = "white";
+              element2.style.backgroundColor = "black";
+
+              //element3.style.color = "white";
+              //element3.style.backgroundImage = "url('mindset 1.PNG')";
+
+              document.body.removeChild(newButton)
+
+              newButtonDark.textContent = 'White Mode';
+              document.body.appendChild(newButtonDark);	
+    
+              const myButtonA = document.getElementById("myButtonA");
+              const myButtona = document.getElementById("myButtonB");
+              const myButtonc = document.getElementById("myButtonC");
+              const myButtond = document.getElementById("myButtonD");
+
+
+              myButtonA.addEventListener("mouseover", () => {
+                myButtonA.classList.add("myButtonA-hover-active");
+                myButtonA.style.color = "green";
+              });
+
+              myButtona.addEventListener("mouseover", () => {
+                myButtona.classList.add("myButtonA-hover-active");
+                myButtona.style.color = "green";
+              });
+
+              myButtonc.addEventListener("mouseover", () => {
+                myButtonc.classList.add("myButtonA-hover-active");
+                myButtonc.style.color = "green";
+              });
+
+              myButtond.addEventListener("mouseover", () => {
+                myButtond.classList.add("myButtonA-hover-active");
+                myButtond.style.color = "green";
+              });
+
+
+              myButtonA.addEventListener("mouseout", () => {
+                myButtonA.classList.remove("myButtonA-hover-active");
+                myButtonA.style.color = "white";
+              });
+
+              myButtona.addEventListener("mouseout", () => {
+                myButtona.classList.remove("myButtonA-hover-active");
+                myButtona.style.color = "white";
+              });
+
+              myButtonc.addEventListener("mouseout", () => {
+                myButtonc.classList.remove("myButtonA-hover-active");
+                myButtonc.style.color = "white";
+              });
+
+              myButtond.addEventListener("mouseout", () => {
+                myButtond.classList.remove("myButtonA-hover-active");
+                myButtond.style.color = "white";
+              });
+              
+
+              newButtonDark.style.position = 'absolute';
+              newButtonDark.style.top = '0px'; 
+              newButtonDark.style.left = '0px'; 
+
+              newButtonDark.addEventListener('click', () => {
+                  document.body.style.backgroundColor = "white";
+                  document.body.style.color = "white"
+
+                  element.style.color = "black";
+                  element.style.backgroundColor = "white";
+
+                  element2.style.color = "black";
+                  element2.style.backgroundColor = "white";
+
+                  //element3.style.color = "black";
+                  //element3.style.backgroundImage = "";
+
+                  document.body.removeChild(newButtonDark)
+                  newButton.textContent = 'Black Mode';
+                  document.body.appendChild(newButton);
+
+                  const myButtonA = document.getElementById("myButtonA");
+                  const myButtona = document.getElementById("myButtonB");
+                  const myButtonc = document.getElementById("myButtonC");
+                  const myButtond = document.getElementById("myButtonD");
+
+                  myButtonA.addEventListener("mouseover", () => {
+                    myButtonA.classList.add("myButtonA-hover-active"); 
+                    myButtonA.style.color = "white";
+                  });
+
+                  myButtona.addEventListener("mouseover", () => {
+                    myButtona.classList.add("myButtonA-hover-active"); 
+                    myButtona.style.color = "white";
+                  });
+
+                  myButtonc.addEventListener("mouseover", () => {
+                    myButtonc.classList.add("myButtonA-hover-active"); 
+                    myButtonc.style.color = "white";
+                  });
+
+                  myButtond.addEventListener("mouseover", () => {
+                    myButtond.classList.add("myButtonA-hover-active"); 
+                    myButtond.style.color = "white";
+                  });
+
+                  myButtonA.addEventListener("mouseout", () => {
+                    myButtonA.classList.remove("myButtonA-hover-active"); 
+                    myButtonA.style.color = "white";
+                  });
+
+                  myButtona.addEventListener("mouseout", () => {
+                    myButtona.classList.remove("myButtonA-hover-active"); 
+                    myButtona.style.color = "white";
+                  });
+
+                  myButtonc.addEventListener("mouseout", () => {
+                    myButtonc.classList.remove("myButtonA-hover-active"); 
+                    myButtonc.style.color = "white";
+                  });
+
+                  myButtond.addEventListener("mouseout", () => {
+                    myButtond.classList.remove("myButtonA-hover-active"); 
+                    myButtond.style.color = "white";
+                  });
+              });
+          });
+      }
+  }
+</script>
+</html>
+
